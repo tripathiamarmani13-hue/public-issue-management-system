@@ -1,0 +1,25 @@
+{
+  "name": "public-issue-management-system",
+  "version": "1.0.0",
+  "description": "Public Issue Management System - A modern civic-tech web application built with HTML5, CSS3, Vanilla JS, Node.js, Express.js, and JSON file storage.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "civic-tech",
+    "public-issue-management",
+    "express",
+    "mca-project"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^1.4.5-lts.2"
+  }
+}
